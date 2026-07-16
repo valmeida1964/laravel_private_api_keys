@@ -36,5 +36,6 @@ class CreateApiUser extends Command
         $this->info("API Key: {$user->api_key}");
         $this->info('Please keep this key safe. Copy to a safe place!');
 
+        return 0;
     }
 }
