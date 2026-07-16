@@ -5,7 +5,7 @@ use App\Http\Middleware\AuthApiKey;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/status', [MainController::class, 'status']);
-
+                   
 Route::middleware([AuthApiKey::class])->group(function(){
     
     Route::get('/categories', [MainController::class, 'listCategories']);
